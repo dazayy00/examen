@@ -1,0 +1,10 @@
+Logic\PayPalService.class
+Model\Paypal.class
+GUI\TechMarket.class
+Model\TarjetaDebito.class
+Logic\TarjetaCreditoService.class
+Logic\TarjetaDebitoService.class
+Model\AplicarDescuento.class
+Logic\PagosManager.class
+Model\TarjetaCredito.class
+Model\Pago.class
